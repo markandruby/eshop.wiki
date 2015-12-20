@@ -17,3 +17,6 @@ bundle exec rake sandbox
 rails s
 6. view
 http://localhost:3000/
+
+7. each time relogin, need to specify rails again
+rvm use 2.2
